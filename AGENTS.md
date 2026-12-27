@@ -95,7 +95,7 @@ Measure before and after on the same machine, or make no claim; `/ruby-gem:perf`
 
 - **Verify:** `bundle exec rspec` (exit status) · `bundle exec rubocop lib spec examples Rakefile` · `bundle exec rake metrics` · tagging, PDF/A or PDF/UA touched: `bundle exec rake verify:conformance` · `docs/`: `cd docs && bundle exec rubocop && bundle exec rspec`
 - **Specs:** fast loop `bundle exec rspec <file>`; full suite `bundle exec rspec`; Rails `BUNDLE_GEMFILE=gemfiles/rails.gemfile bundle exec rake spec:rails`; two worktrees at once: yes
-- **CI:** required `Lint`, `Ruby 3.4`, `Ruby 4.0`, `Docs site`, both `conformance / ...`; `Metrics gate`, `PDF/A and PDF/UA (veraPDF)`, `Readers (macOS, PDFKit)`, `Rails` are not required but must be green; full suite on the PR; failure report none
+- **CI:** required `Lint`, `Ruby 3.4`, `Ruby 4.0`, `Docs site`, both `conformance / ...`; `Metrics gate`, `PDF/A and PDF/UA (veraPDF)`, `Readers (macOS, PDFKit)`, `Rails`, `Ruby 4.1` are not required but must be green; full suite on the PR; failure report none
 - **Review bot:** cubic (threads must be resolved)
 - **Merge:** squash — `gh pr merge <PR> --squash --delete-branch`
 - **PR contract:** `## Summary` (`Closes #N`), `## Test plan`; labels per `## Labels`; layout change: say what the rendered picture showed; conformance claim: name the veraPDF rule
