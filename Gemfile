@@ -31,7 +31,7 @@ group :benchmark do
   # Linux and macOS. `rake bench` runs without it and says so. Its precompiled
   # gems stop below Ruby 4.1 and its source gem doesn't build there, so it isn't
   # installed on 4.1 until upstream publishes gems for it.
-  install_if -> { Gem.ruby_version < Gem::Version.new("4.1.0") } do
+  install_if -> { Gem.ruby_version < Gem::Version.new("4.1.dev") } do
     gem "sghtmltopdf", "~> 0.5.1", require: false
   end
   gem "stackprof", require: false
